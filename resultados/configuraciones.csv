@@ -1,0 +1,3 @@
+model,graph,iterations,neighbors,cells,anchors,genes,seed
+GAT,kNN dirigido; GATConv agrega autoaristas,100,10,1606,650,2502,20261210
+LPA_Likelihood,kNN simetrizado; refinamiento por similitud coseno,100,10,1606,650,2502,20261210

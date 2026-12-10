@@ -1,0 +1,16 @@
+﻿{
+  "tissue": "BRCA-A",
+  "seed": 20261210,
+  "spots": 100,
+  "cells_per_type": 120,
+  "genes": 2500,
+  "halo_px": 200,
+  "neighbors": 10,
+  "nu": 10,
+  "search_neighbors": 50,
+  "threads": 4,
+  "experiments": {
+    "GAT": "05_Experimento_A_GAT",
+    "LPA_Likelihood": "06_Experimento_B_LPA"
+  }
+}

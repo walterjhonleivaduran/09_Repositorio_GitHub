@@ -1,0 +1,8 @@
+group,stage,seconds,peak_rss_mib,peak_vram_mib,device,completed
+Común,ExtractFeatures,8.696,876.1,,cpu,True
+Común,CVAE y warm start RCTD,518.022,1632.9,,cpu,True
+Común,Identificación discreta compartida,477.005,1774.4,,cpu,True
+GAT,Propagación,8.769,670.4,,cpu,True
+GAT,GeneEnhancement,3.467,735.8,,cpu,True
+LPA_Likelihood,Propagación,1.004,596.2,,cpu,True
+LPA_Likelihood,GeneEnhancement,2.467,721.7,,cpu,True

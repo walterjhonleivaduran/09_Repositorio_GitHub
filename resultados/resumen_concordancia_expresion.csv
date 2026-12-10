@@ -1,0 +1,5 @@
+metric,genes_with_metric,median
+mae_between_models,2502,0.06229592114686966
+rmse_between_models,2502,0.12134867906570435
+pearson_between_models,2502,0.7762095332145691
+spearman_between_models,2502,0.7787943797125552

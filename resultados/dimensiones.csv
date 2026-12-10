@@ -1,0 +1,5 @@
+dataset,scope,observations,genes
+Visium,original,2518,17943
+Visium,pilot,100,2502
+scRNA-seq,original,100064,29733
+scRNA-seq,pilot,1080,2502

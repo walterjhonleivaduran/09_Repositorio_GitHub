@@ -1,0 +1,36 @@
+cell_type,cells,model,scope
+Cancer Epithelial,422,GAT,todas
+Endothelial,381,GAT,todas
+PVL,208,GAT,todas
+Myeloid,205,GAT,todas
+CAFs,122,GAT,todas
+Normal Epithelial,109,GAT,todas
+T-cells,106,GAT,todas
+B-cells,39,GAT,todas
+Plasmablasts,14,GAT,todas
+Cancer Epithelial,496,LPA_Likelihood,todas
+Endothelial,332,LPA_Likelihood,todas
+Myeloid,231,LPA_Likelihood,todas
+PVL,167,LPA_Likelihood,todas
+Normal Epithelial,158,LPA_Likelihood,todas
+CAFs,101,LPA_Likelihood,todas
+T-cells,89,LPA_Likelihood,todas
+B-cells,21,LPA_Likelihood,todas
+Plasmablasts,11,LPA_Likelihood,todas
+Cancer Epithelial,272,GAT,sin_ancla
+Endothelial,238,GAT,sin_ancla
+PVL,137,GAT,sin_ancla
+Myeloid,110,GAT,sin_ancla
+T-cells,62,GAT,sin_ancla
+Normal Epithelial,56,GAT,sin_ancla
+CAFs,54,GAT,sin_ancla
+B-cells,24,GAT,sin_ancla
+Plasmablasts,3,GAT,sin_ancla
+Cancer Epithelial,346,LPA_Likelihood,sin_ancla
+Endothelial,189,LPA_Likelihood,sin_ancla
+Myeloid,136,LPA_Likelihood,sin_ancla
+Normal Epithelial,105,LPA_Likelihood,sin_ancla
+PVL,96,LPA_Likelihood,sin_ancla
+T-cells,45,LPA_Likelihood,sin_ancla
+CAFs,33,LPA_Likelihood,sin_ancla
+B-cells,6,LPA_Likelihood,sin_ancla
